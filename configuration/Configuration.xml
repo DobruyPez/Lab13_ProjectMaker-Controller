@@ -273,6 +273,7 @@
 			<Role>Исполнитель</Role>
 			<CommonModule>УчетЗадач</CommonModule>
 			<CommonForm>РабочийСтол</CommonForm>
+			<CommonCommand>Просроченные</CommonCommand>
 			<Catalog>Исполнители</Catalog>
 			<Catalog>СтатусыЗадач</Catalog>
 			<Catalog>Проекты</Catalog>
