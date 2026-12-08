@@ -1,0 +1,410 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Group>Vertical</Group>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="КнопкаОткрытьЗадачу" id="200">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОткрытьЗадачу</CommandName>
+				<ExtendedTooltip name="КнопкаОткрытьЗадачуРасширеннаяПодсказка" id="204"/>
+			</Button>
+			<Button name="КнопкаОткрытьПроекты" id="201">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОткрытьПроекты</CommandName>
+				<ExtendedTooltip name="КнопкаОткрытьПроектыРасширеннаяПодсказка" id="205"/>
+			</Button>
+			<Button name="КнопкаОткрытьСводку" id="202">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОткрытьСводку</CommandName>
+				<ExtendedTooltip name="КнопкаОткрытьСводкуРасширеннаяПодсказка" id="206"/>
+			</Button>
+			<Button name="КнопкаОткрытьЗагрузку" id="203">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОткрытьЗагрузку</CommandName>
+				<ExtendedTooltip name="КнопкаОткрытьЗагрузкуРасширеннаяПодсказка" id="207"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="ПолеПроект" id="101">
+			<DataPath>ОтборПроект</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проект</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ПолеПроектКонтекстноеМеню" id="208"/>
+			<ExtendedTooltip name="ПолеПроектРасширеннаяПодсказка" id="209"/>
+		</InputField>
+		<InputField name="ПолеСтатус" id="102">
+			<DataPath>ОтборСтатус</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ПолеСтатусКонтекстноеМеню" id="211"/>
+			<ExtendedTooltip name="ПолеСтатусРасширеннаяПодсказка" id="212"/>
+		</InputField>
+		<InputField name="ПолеПросрочка" id="103">
+			<DataPath>ПризнакПросрочки</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Только просроченные</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ПолеПросрочкаКонтекстноеМеню" id="214"/>
+			<ExtendedTooltip name="ПолеПросрочкаРасширеннаяПодсказка" id="215"/>
+		</InputField>
+		<LabelField name="ПолеСообщение" id="104">
+			<DataPath>СообщениеСписка</DataPath>
+			<ContextMenu name="ПолеСообщениеКонтекстноеМеню" id="217"/>
+			<ExtendedTooltip name="ПолеСообщениеРасширеннаяПодсказка" id="218"/>
+		</LabelField>
+		<Table name="Задачи" id="105">
+			<Representation>List</Representation>
+			<ChangeRowSet>false</ChangeRowSet>
+			<ChangeRowOrder>false</ChangeRowOrder>
+			<DataPath>СписокЗадач</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ЗадачиКонтекстноеМеню" id="220"/>
+			<AutoCommandBar name="ЗадачиКоманднаяПанель" id="221"/>
+			<ExtendedTooltip name="ЗадачиРасширеннаяПодсказка" id="222"/>
+			<SearchStringAddition name="ЗадачиСтрокаПоиска" id="223">
+				<AdditionSource>
+					<Item>Задачи</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗадачиСтрокаПоискаКонтекстноеМеню" id="224"/>
+				<ExtendedTooltip name="ЗадачиСтрокаПоискаРасширеннаяПодсказка" id="225"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ЗадачиСостояниеПросмотра" id="226">
+				<AdditionSource>
+					<Item>Задачи</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗадачиСостояниеПросмотраКонтекстноеМеню" id="227"/>
+				<ExtendedTooltip name="ЗадачиСостояниеПросмотраРасширеннаяПодсказка" id="228"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ЗадачиУправлениеПоиском" id="229">
+				<AdditionSource>
+					<Item>Задачи</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗадачиУправлениеПоискомКонтекстноеМеню" id="230"/>
+				<ExtendedTooltip name="ЗадачиУправлениеПоискомРасширеннаяПодсказка" id="231"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="КолонкаНазвание" id="110">
+					<DataPath>СписокЗадач.Название</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Задача</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="КолонкаНазваниеКонтекстноеМеню" id="232"/>
+					<ExtendedTooltip name="КолонкаНазваниеРасширеннаяПодсказка" id="233"/>
+				</LabelField>
+				<LabelField name="КолонкаПроект" id="111">
+					<DataPath>СписокЗадач.Проект</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Проект</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="КолонкаПроектКонтекстноеМеню" id="235"/>
+					<ExtendedTooltip name="КолонкаПроектРасширеннаяПодсказка" id="236"/>
+				</LabelField>
+				<LabelField name="КолонкаИсполнитель" id="112">
+					<DataPath>СписокЗадач.Исполнитель</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Исполнитель</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="КолонкаИсполнительКонтекстноеМеню" id="238"/>
+					<ExtendedTooltip name="КолонкаИсполнительРасширеннаяПодсказка" id="239"/>
+				</LabelField>
+				<LabelField name="КолонкаСрок" id="113">
+					<DataPath>СписокЗадач.Срок</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Срок</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="КолонкаСрокКонтекстноеМеню" id="241"/>
+					<ExtendedTooltip name="КолонкаСрокРасширеннаяПодсказка" id="242"/>
+				</LabelField>
+				<LabelField name="КолонкаСтатус" id="114">
+					<DataPath>СписокЗадач.Статус</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статус</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="КолонкаСтатусКонтекстноеМеню" id="244"/>
+					<ExtendedTooltip name="КолонкаСтатусРасширеннаяПодсказка" id="245"/>
+				</LabelField>
+				<LabelField name="КолонкаМетки" id="115">
+					<DataPath>СписокЗадач.Метки</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отметки</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="КолонкаМеткиКонтекстноеМеню" id="247"/>
+					<ExtendedTooltip name="КолонкаМеткиРасширеннаяПодсказка" id="248"/>
+				</LabelField>
+			</ChildItems>
+		</Table>
+		<UsualGroup name="ФильтрыИСсылки" id="106">
+			<Group>Horizontal</Group>
+			<ExtendedTooltip name="ФильтрыИСсылкиРасширеннаяПодсказка" id="258"/>
+			<ChildItems>
+				<Button name="КнопкаОбновитьСписок" id="180">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ОбновитьСписок</CommandName>
+					<ExtendedTooltip name="КнопкаОбновитьСписокРасширеннаяПодсказка" id="259"/>
+				</Button>
+				<Button name="КнопкаТолькоПросроченные" id="181">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ТолькоПросроченные</CommandName>
+					<ExtendedTooltip name="КнопкаТолькоПросроченныеРасширеннаяПодсказка" id="260"/>
+				</Button>
+				<Button name="КнопкаСброситьОтбор" id="182">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.СброситьОтбор</CommandName>
+					<ExtendedTooltip name="КнопкаСброситьОтборРасширеннаяПодсказка" id="261"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="СписокЗадач" id="1">
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Название" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Задача</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Проект" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Проект</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Проекты</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Исполнитель" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Исполнитель</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Исполнители</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Срок" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Срок</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="Статус" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статус</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СтатусыЗадач</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Метки" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отметки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Ссылка" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:DocumentRef.ПостановкаЗадачи</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Просрочена" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Просрочена</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Критичная" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Критичная</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ОтборПроект" id="2">
+			<Type>
+				<v8:Type>cfg:CatalogRef.Проекты</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтборСтатус" id="3">
+			<Type>
+				<v8:Type>cfg:CatalogRef.СтатусыЗадач</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПризнакПросрочки" id="4">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СообщениеСписка" id="5">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ОткрытьЗадачу" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть задачу</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ОткрытьЗадачу</Action>
+		</Command>
+		<Command name="ОткрытьПроекты" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проекты</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ОткрытьПроекты</Action>
+		</Command>
+		<Command name="ОткрытьСводку" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сводка по проекту</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ОткрытьСводку</Action>
+		</Command>
+		<Command name="ОткрытьЗагрузку" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузка исполнителей</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ОткрытьЗагрузку</Action>
+		</Command>
+		<Command name="ОбновитьСписок" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ОбновитьСписок</Action>
+		</Command>
+		<Command name="ТолькоПросроченные" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Просроченные</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ТолькоПросроченные</Action>
+		</Command>
+		<Command name="СброситьОтбор" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сбросить</v8:content>
+				</v8:item>
+			</Title>
+			<Action>СброситьОтбор</Action>
+		</Command>
+	</Commands>
+	<Parameters>
+		<Parameter name="ПроектДляОтбора">
+			<Type>
+				<v8:Type>cfg:CatalogRef.Проекты</v8:Type>
+			</Type>
+		</Parameter>
+	</Parameters>
+</Form>

@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Group>Vertical</Group>
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="КнопкаЗаписьКарточки" id="200">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ЗаписьКарточки</CommandName>
+				<ExtendedTooltip name="КнопкаЗаписьКарточкиРасширеннаяПодсказка" id="202"/>
+			</Button>
+			<Button name="КнопкаПроведениеКарточки" id="201">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ПроведениеКарточки</CommandName>
+				<ExtendedTooltip name="КнопкаПроведениеКарточкиРасширеннаяПодсказка" id="203"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<LabelField name="ПолеNumber" id="1">
+			<DataPath>Объект.Number</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номер</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ПолеNumberКонтекстноеМеню" id="204"/>
+			<ExtendedTooltip name="ПолеNumberРасширеннаяПодсказка" id="205"/>
+		</LabelField>
+		<InputField name="ПолеDate" id="2">
+			<DataPath>Объект.Date</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ПолеDateКонтекстноеМеню" id="207"/>
+			<ExtendedTooltip name="ПолеDateРасширеннаяПодсказка" id="208"/>
+		</InputField>
+		<InputField name="ПолеЗадача" id="3">
+			<DataPath>Объект.Задача</DataPath>
+			<ContextMenu name="ПолеЗадачаКонтекстноеМеню" id="210"/>
+			<ExtendedTooltip name="ПолеЗадачаРасширеннаяПодсказка" id="211"/>
+		</InputField>
+		<InputField name="ПолеСтатус" id="4">
+			<DataPath>Объект.Статус</DataPath>
+			<ContextMenu name="ПолеСтатусКонтекстноеМеню" id="213"/>
+			<ExtendedTooltip name="ПолеСтатусРасширеннаяПодсказка" id="214"/>
+		</InputField>
+		<InputField name="ПолеЧасы" id="5">
+			<DataPath>Объект.Часы</DataPath>
+			<Format>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ЧДЦ=2</v8:content>
+				</v8:item>
+			</Format>
+			<ContextMenu name="ПолеЧасыКонтекстноеМеню" id="216"/>
+			<ExtendedTooltip name="ПолеЧасыРасширеннаяПодсказка" id="217"/>
+		</InputField>
+		<InputField name="ПолеКомментарий" id="6">
+			<DataPath>Объект.Комментарий</DataPath>
+			<ContextMenu name="ПолеКомментарийКонтекстноеМеню" id="219"/>
+			<ExtendedTooltip name="ПолеКомментарийРасширеннаяПодсказка" id="220"/>
+		</InputField>
+		<LabelField name="ПолеПроведен" id="7">
+			<DataPath>Объект.Posted</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проведён</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ПолеПроведенКонтекстноеМеню" id="222"/>
+			<ExtendedTooltip name="ПолеПроведенРасширеннаяПодсказка" id="223"/>
+		</LabelField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ОтчетОВыполнении</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗаписьКарточки" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ЗаписьКарточки</Action>
+		</Command>
+		<Command name="ПроведениеКарточки" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Провести</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ПроведениеКарточки</Action>
+		</Command>
+	</Commands>
+	<Parameters>
+		<Parameter name="ЗадачаДляОтчета">
+			<Type>
+				<v8:Type>cfg:DocumentRef.ПостановкаЗадачи</v8:Type>
+			</Type>
+		</Parameter>
+	</Parameters>
+</Form>
