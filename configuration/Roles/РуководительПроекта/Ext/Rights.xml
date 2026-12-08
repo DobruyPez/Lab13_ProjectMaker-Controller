@@ -169,6 +169,10 @@
 				<condition>ГДЕ &amp;ТекущийИсполнитель &lt;&gt; ЗНАЧЕНИЕ(Справочник.Исполнители.ПустаяСсылка) И Проект.Руководитель = &amp;ТекущийИсполнитель</condition>
 			</restrictionByCondition>
 		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
 	</object>
 	<object>
 		<name>SessionParameter.ТекущийИсполнитель</name>
@@ -229,6 +233,17 @@
 		</right>
 		<right>
 			<name>Output</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.ЗагрузкаИсполнителей</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
