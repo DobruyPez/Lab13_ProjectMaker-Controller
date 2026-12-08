@@ -1,34 +1,37 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.21">
 	<ConfigVersions>
-		<Metadata name="AccumulationRegister.ВремяВыполнения" id="58e668bd-89f7-518f-92a9-7e1fc08b9c91" configVersion="b81448f26a67ad458295c5cd5566cac400000000">
+		<Metadata name="AccumulationRegister.ВремяВыполнения" id="58e668bd-89f7-518f-92a9-7e1fc08b9c91" configVersion="be9db71bcb350147a2c1ad4ddd8446e000000000">
 			<Metadata name="AccumulationRegister.ВремяВыполнения.Dimension.Исполнитель" id="362158b3-f030-56af-ba58-7cdc46a7ca5c"/>
 			<Metadata name="AccumulationRegister.ВремяВыполнения.Dimension.Задача" id="5b2b9a88-9d09-5fa6-b595-a887d2ae7b74"/>
 			<Metadata name="AccumulationRegister.ВремяВыполнения.Resource.Часы" id="7d574a6d-9152-5668-bddb-d7dde98f08ab"/>
 			<Metadata name="AccumulationRegister.ВремяВыполнения.Dimension.Проект" id="867e8afa-fba5-5882-a237-7cc1bd4a4514"/>
 		</Metadata>
-		<Metadata name="Catalog.Исполнители" id="9cef9d51-a7d5-58df-89b3-ea639ef57347" configVersion="ee088441de6d924a90f7ade490e6f72100000000">
+		<Metadata name="Catalog.Исполнители" id="9cef9d51-a7d5-58df-89b3-ea639ef57347" configVersion="37b85a07434f3345b6388b295f57b71800000000">
 			<Metadata name="Catalog.Исполнители.Attribute.ИдентификаторПользователяИБ" id="43e5516b-c897-54ff-9357-d5fe767a2c4f"/>
 			<Metadata name="Catalog.Исполнители.Attribute.Активен" id="78c52310-5919-534a-bddf-5b14bd9edaf4"/>
 		</Metadata>
-		<Metadata name="Catalog.Проекты" id="0469f41a-70df-5a4d-aa6d-f5aee6322f9a" configVersion="c47cb9998e12944885842bb573814f6500000000">
+		<Metadata name="Catalog.Проекты" id="0469f41a-70df-5a4d-aa6d-f5aee6322f9a" configVersion="7fb54036005cda4f9d3363dceb9efeb000000000">
 			<Metadata name="Catalog.Проекты.Attribute.Начало" id="040104bb-a6e6-5551-aebf-a2648ff64827"/>
 			<Metadata name="Catalog.Проекты.Attribute.Руководитель" id="6a5007c8-4ef1-5eb8-a3ae-f6d0c5b3babe"/>
 			<Metadata name="Catalog.Проекты.Attribute.Состояние" id="98e57748-330a-5087-b0bf-b023610ef904"/>
 			<Metadata name="Catalog.Проекты.Attribute.Срок" id="a5d3a909-031f-5ee9-9ab5-45d8d246bf5e"/>
 			<Metadata name="Catalog.Проекты.Attribute.ДатаЗакрытия" id="b04970bd-7d51-520e-b82e-3685dce16577"/>
 		</Metadata>
-		<Metadata name="Catalog.СтатусыЗадач" id="82baa7c3-9da5-5fae-911d-ac10a080698c" configVersion="9cd2266c3bec0d4da5c1231ac664f41e00000000"/>
-		<Metadata name="Catalog.СтатусыЗадач.Predefined" id="82baa7c3-9da5-5fae-911d-ac10a080698c.1c" configVersion="0b2ae9b8a250104f827ca8b03bdd98b700000000"/>
-		<Metadata name="Configuration.ProjectMaker" id="d14e45d2-52a8-4556-98b2-46990231f27e" configVersion="3cdba5d9e618c14ca7ff7ab999d85daf00000000"/>
-		<Metadata name="Document.ОтчетОВыполнении" id="58688b46-0e28-57e9-b94e-dfd27a1298d9" configVersion="b16321d850c4044a8d27574aab3d64f100000000">
+		<Metadata name="Catalog.Проекты.ObjectModule" id="0469f41a-70df-5a4d-aa6d-f5aee6322f9a.0" configVersion="f7a36c24f5cf1844a25ea123a4f2424000000000"/>
+		<Metadata name="Catalog.СтатусыЗадач" id="82baa7c3-9da5-5fae-911d-ac10a080698c" configVersion="3c97d8de4d64504783f0ba3830fc471200000000"/>
+		<Metadata name="Catalog.СтатусыЗадач.Predefined" id="82baa7c3-9da5-5fae-911d-ac10a080698c.1c" configVersion="af43f15c11d8654ab2b788cb1d48fc9900000000"/>
+		<Metadata name="CommonModule.УчетЗадач" id="9ad26264-a117-4b2d-b415-fd44eed53f55" configVersion="cf91dc05e40c93409ccabd1246be308c00000000"/>
+		<Metadata name="CommonModule.УчетЗадач.Module" id="9ad26264-a117-4b2d-b415-fd44eed53f55.0" configVersion="190847af132f6c4ead4b66b4688bdc0a00000000"/>
+		<Metadata name="Configuration.ProjectMaker" id="d14e45d2-52a8-4556-98b2-46990231f27e" configVersion="e36344f2c370dc4b9dcd200bb3eedc5c00000000"/>
+		<Metadata name="Document.ОтчетОВыполнении" id="58688b46-0e28-57e9-b94e-dfd27a1298d9" configVersion="9ca768990f2ce746ab5570ce8268445b00000000">
 			<Metadata name="Document.ОтчетОВыполнении.Attribute.Часы" id="6162c4f9-edc4-55ee-a0e1-7e0d366d82df"/>
 			<Metadata name="Document.ОтчетОВыполнении.Attribute.Задача" id="c5d06605-1326-51f7-a224-3d4b89d2cc0e"/>
 			<Metadata name="Document.ОтчетОВыполнении.Attribute.Статус" id="d0323427-b61c-5a53-8f12-15a6c1ab05ce"/>
 			<Metadata name="Document.ОтчетОВыполнении.Attribute.Комментарий" id="de67b253-3347-5bf4-b7f4-b8b52638b595"/>
 		</Metadata>
-		<Metadata name="Document.ОтчетОВыполнении.ObjectModule" id="58688b46-0e28-57e9-b94e-dfd27a1298d9.0" configVersion="f6740b4074396c49ab517f40a92205f900000000"/>
-		<Metadata name="Document.ПостановкаЗадачи" id="548ff5a8-bc33-5478-84c6-aadfbf895ddb" configVersion="8545b01dbc08284aa349d86c9704416f00000000">
+		<Metadata name="Document.ОтчетОВыполнении.ObjectModule" id="58688b46-0e28-57e9-b94e-dfd27a1298d9.0" configVersion="7a674a2a7192a84bba731450251bf6e600000000"/>
+		<Metadata name="Document.ПостановкаЗадачи" id="548ff5a8-bc33-5478-84c6-aadfbf895ddb" configVersion="22d9ce379fc5b64098f8be5d05485bce00000000">
 			<Metadata name="Document.ПостановкаЗадачи.Attribute.Проект" id="1db26cf6-ab8d-5e76-a784-0a3c0c7542b0"/>
 			<Metadata name="Document.ПостановкаЗадачи.Attribute.Название" id="35f7f656-f119-5cdb-a50d-d73906232fd8"/>
 			<Metadata name="Document.ПостановкаЗадачи.Attribute.Описание" id="5562f09f-74f2-5308-92bd-171a65ec7b02"/>
@@ -37,27 +40,27 @@
 			<Metadata name="Document.ПостановкаЗадачи.Attribute.ПланЧасов" id="df665bd9-5071-5e0b-a222-4ec9e29e94bb"/>
 			<Metadata name="Document.ПостановкаЗадачи.Attribute.Исполнитель" id="ea9c04e3-6fa1-5b1c-a2d1-c8c41e6ccf21"/>
 		</Metadata>
-		<Metadata name="Document.ПостановкаЗадачи.ObjectModule" id="548ff5a8-bc33-5478-84c6-aadfbf895ddb.0" configVersion="91afc59bfef5574ab465efa7c65d906800000000"/>
-		<Metadata name="Enum.СостоянияПроектов" id="064816a0-6830-5205-bc19-66e00af9d5df" configVersion="0ecddfd13ff46940bd0657f795f1158000000000">
+		<Metadata name="Document.ПостановкаЗадачи.ObjectModule" id="548ff5a8-bc33-5478-84c6-aadfbf895ddb.0" configVersion="481aeb899ea6854fada3790fc551386c00000000"/>
+		<Metadata name="Enum.СостоянияПроектов" id="064816a0-6830-5205-bc19-66e00af9d5df" configVersion="03132b64ee96d54e82afce7ea239e4c600000000">
 			<Metadata name="Enum.СостоянияПроектов.EnumValue.Закрыт" id="95cd2f48-32d6-5666-b94f-a77b81b4bd85"/>
 			<Metadata name="Enum.СостоянияПроектов.EnumValue.Подготовка" id="f1260a6e-4f0f-5072-9246-a952b876c496"/>
 			<Metadata name="Enum.СостоянияПроектов.EnumValue.Активен" id="f4394874-f5a5-5234-b7c8-570d2a509807"/>
 		</Metadata>
-		<Metadata name="InformationRegister.ИсторияСтатусов" id="1980bccb-c7df-578a-ad72-3a3b4df882b9" configVersion="efc3bd103c6b7447931e40508b66971400000000">
+		<Metadata name="InformationRegister.ИсторияСтатусов" id="1980bccb-c7df-578a-ad72-3a3b4df882b9" configVersion="df0bd11e2c3a054694c044f590c1884c00000000">
 			<Metadata name="InformationRegister.ИсторияСтатусов.Dimension.Задача" id="1b724e63-e0ef-5b92-b232-58707f034f6c"/>
 			<Metadata name="InformationRegister.ИсторияСтатусов.Attribute.Проект" id="2aa32529-a554-571b-ad0c-ae49dae7d0c9"/>
 			<Metadata name="InformationRegister.ИсторияСтатусов.Attribute.Исполнитель" id="373210ec-9423-546d-8f9f-ac3c9f109642"/>
 			<Metadata name="InformationRegister.ИсторияСтатусов.Resource.Статус" id="5692248d-71a9-5a6e-9d3e-0e197485e804"/>
 		</Metadata>
-		<Metadata name="Language.Русский" id="d693f7e0-8cb4-4e71-8fdd-ec8916ae6a3f" configVersion="7b260fe08344d946944ac3d79ca64e2b00000000"/>
-		<Metadata name="Role.Администратор" id="ba48bffc-9fd7-5203-900f-22b2b9f0f071" configVersion="8f3608de5ac11c4bb5f69a00a17bd9c900000000"/>
-		<Metadata name="Role.Администратор.Rights" id="ba48bffc-9fd7-5203-900f-22b2b9f0f071.0" configVersion="359fcda59c8eec4580d6756888f5bc6700000000"/>
-		<Metadata name="Role.Исполнитель" id="56b74ccf-e363-5e61-9233-5e923e23cd5a" configVersion="a29331ca1535c448a83c097f6bbc09e400000000"/>
-		<Metadata name="Role.Исполнитель.Rights" id="56b74ccf-e363-5e61-9233-5e923e23cd5a.0" configVersion="1a22ebde95e5c140bcfbb20e43af7bd500000000"/>
-		<Metadata name="Role.РуководительПроекта" id="b5e9402d-2385-5db9-8da5-ab7b96443fda" configVersion="40337c7baa8289459e860897615adfab00000000"/>
-		<Metadata name="Role.РуководительПроекта.Rights" id="b5e9402d-2385-5db9-8da5-ab7b96443fda.0" configVersion="e529416cbcb7eb4ba2480e65f52f5fcb00000000"/>
-		<Metadata name="Subsystem.Администрирование" id="55c50069-364d-5e63-a438-3f895086f5f4" configVersion="cc3b29686431bb428994af9f9f524e0800000000"/>
-		<Metadata name="Subsystem.Задачи" id="19880e18-f562-5c4e-a51c-8d86082b9b8d" configVersion="9ad9535a9472d8499444e9a5cded6f9500000000"/>
-		<Metadata name="Subsystem.Проекты" id="2e3dd1ba-291b-5e9f-9b6e-c4258216b8ef" configVersion="3e5da916fd9d4e41b74960f0963e237500000000"/>
+		<Metadata name="Language.Русский" id="d693f7e0-8cb4-4e71-8fdd-ec8916ae6a3f" configVersion="b4680243bf2fcd4db4d1cd17c4e6924600000000"/>
+		<Metadata name="Role.Администратор" id="ba48bffc-9fd7-5203-900f-22b2b9f0f071" configVersion="38e74a55366e094b834465d331691e3500000000"/>
+		<Metadata name="Role.Администратор.Rights" id="ba48bffc-9fd7-5203-900f-22b2b9f0f071.0" configVersion="0d2d47eb20ab1642bea01918a538bf6800000000"/>
+		<Metadata name="Role.Исполнитель" id="56b74ccf-e363-5e61-9233-5e923e23cd5a" configVersion="c8d79471970f5f4da7f0177403eafcd400000000"/>
+		<Metadata name="Role.Исполнитель.Rights" id="56b74ccf-e363-5e61-9233-5e923e23cd5a.0" configVersion="cf11ca3d2e845e4abce4364550d7ae7f00000000"/>
+		<Metadata name="Role.РуководительПроекта" id="b5e9402d-2385-5db9-8da5-ab7b96443fda" configVersion="835a42e90386a74bb443845bbe6bdff700000000"/>
+		<Metadata name="Role.РуководительПроекта.Rights" id="b5e9402d-2385-5db9-8da5-ab7b96443fda.0" configVersion="d1237e66adcd254687c33c7c4b11b13000000000"/>
+		<Metadata name="Subsystem.Администрирование" id="55c50069-364d-5e63-a438-3f895086f5f4" configVersion="c117b1b30c7d6d48bb998141530f298700000000"/>
+		<Metadata name="Subsystem.Задачи" id="19880e18-f562-5c4e-a51c-8d86082b9b8d" configVersion="5362af8ffad5fe4ebb99eae280737aef00000000"/>
+		<Metadata name="Subsystem.Проекты" id="2e3dd1ba-291b-5e9f-9b6e-c4258216b8ef" configVersion="57357addbfce1b43911dcfe0b2cb0bd900000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>

@@ -270,6 +270,7 @@
 			<Role>Администратор</Role>
 			<Role>РуководительПроекта</Role>
 			<Role>Исполнитель</Role>
+			<CommonModule>УчетЗадач</CommonModule>
 			<Catalog>Исполнители</Catalog>
 			<Catalog>СтатусыЗадач</Catalog>
 			<Catalog>Проекты</Catalog>
