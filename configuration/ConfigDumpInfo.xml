@@ -1,10 +1,16 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.21">
 	<ConfigVersions>
-		<Metadata name="Configuration.ProjectMaker" id="d14e45d2-52a8-4556-98b2-46990231f27e" configVersion="0851f9a27b2120419f981fa4846be9d900000000"/>
-		<Metadata name="Language.Русский" id="d693f7e0-8cb4-4e71-8fdd-ec8916ae6a3f" configVersion="e31049afbc45f04aad43f8d0b9bce8a800000000"/>
-		<Metadata name="Subsystem.Администрирование" id="55c50069-364d-5e63-a438-3f895086f5f4" configVersion="de52ac87185b9243a08e68a3e00a235e00000000"/>
-		<Metadata name="Subsystem.Задачи" id="19880e18-f562-5c4e-a51c-8d86082b9b8d" configVersion="8d96b2e3a6ec2e40a87d4a5c38e7596400000000"/>
-		<Metadata name="Subsystem.Проекты" id="2e3dd1ba-291b-5e9f-9b6e-c4258216b8ef" configVersion="0415f095cd4ed44e8fd252af8509310100000000"/>
+		<Metadata name="Configuration.ProjectMaker" id="d14e45d2-52a8-4556-98b2-46990231f27e" configVersion="51bd87abd13394459e75b7ce687f297900000000"/>
+		<Metadata name="Language.Русский" id="d693f7e0-8cb4-4e71-8fdd-ec8916ae6a3f" configVersion="26a437a36ac6eb4f9b88de01810f522600000000"/>
+		<Metadata name="Role.Администратор" id="ba48bffc-9fd7-5203-900f-22b2b9f0f071" configVersion="ee0712c88582c64fa1df80d12b3a8edb00000000"/>
+		<Metadata name="Role.Администратор.Rights" id="ba48bffc-9fd7-5203-900f-22b2b9f0f071.0" configVersion="7f697a7e996d6849af463c5882fcae0200000000"/>
+		<Metadata name="Role.Исполнитель" id="56b74ccf-e363-5e61-9233-5e923e23cd5a" configVersion="5f971f4d3b2bd848b30e97791f6ca7d900000000"/>
+		<Metadata name="Role.Исполнитель.Rights" id="56b74ccf-e363-5e61-9233-5e923e23cd5a.0" configVersion="ffad9d979fce8f479721b8ccb4386a0000000000"/>
+		<Metadata name="Role.РуководительПроекта" id="b5e9402d-2385-5db9-8da5-ab7b96443fda" configVersion="daec27c17f245e4ba2132f5f1df5fa5e00000000"/>
+		<Metadata name="Role.РуководительПроекта.Rights" id="b5e9402d-2385-5db9-8da5-ab7b96443fda.0" configVersion="d75fd85e1f439342b7470e340d66a01500000000"/>
+		<Metadata name="Subsystem.Администрирование" id="55c50069-364d-5e63-a438-3f895086f5f4" configVersion="7462ab5f07eddf4da4e61843b01fb36b00000000"/>
+		<Metadata name="Subsystem.Задачи" id="19880e18-f562-5c4e-a51c-8d86082b9b8d" configVersion="fc21d4f8b78f78429550c024d2848fc200000000"/>
+		<Metadata name="Subsystem.Проекты" id="2e3dd1ba-291b-5e9f-9b6e-c4258216b8ef" configVersion="9f96df91e7ba4c49b0f6b5abd2f957f800000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>
