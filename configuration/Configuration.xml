@@ -264,6 +264,9 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<Subsystem>Проекты</Subsystem>
+			<Subsystem>Задачи</Subsystem>
+			<Subsystem>Администрирование</Subsystem>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
