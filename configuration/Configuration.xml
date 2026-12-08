@@ -276,6 +276,8 @@
 			<Document>ПостановкаЗадачи</Document>
 			<Document>ОтчетОВыполнении</Document>
 			<Enum>СостоянияПроектов</Enum>
+			<InformationRegister>ИсторияСтатусов</InformationRegister>
+			<AccumulationRegister>ВремяВыполнения</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
