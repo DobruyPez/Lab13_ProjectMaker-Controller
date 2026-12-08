@@ -92,7 +92,7 @@ try {
     }
     [IO.File]::WriteAllText($commonMetadata, $commonXml.Replace('<ServerCall>false</ServerCall>', '<ServerCall>true</ServerCall>'), $utf8)
     $commonModule = Join-Path $source 'CommonModules\УчетЗадач\Ext\Module.bsl'
-    foreach ($part in @('Fixtures.bsl', 'Workflow.bsl', 'Access.bsl', 'Workload.bsl', 'Dispatch.bsl')) {
+    foreach ($part in @('Fixtures.bsl', 'Workflow.bsl', 'Access.bsl', 'Workload.bsl', 'Summary.bsl', 'Dispatch.bsl')) {
         [IO.File]::AppendAllText($commonModule, [Environment]::NewLine + [IO.File]::ReadAllText((Join-Path $PSScriptRoot $part)), $utf8)
     }
     $startup = [IO.File]::ReadAllText((Join-Path $PSScriptRoot 'TestClient.bsl'))
@@ -118,7 +118,9 @@ try {
         @{ Name = 'workload-admin'; User = 'testadmin' },
         @{ Name = 'workload-manager'; User = 'testmanager' },
         @{ Name = 'workload-worker'; User = 'testworker' },
-        @{ Name = 'workload-unmapped'; User = 'testunmapped' }
+        @{ Name = 'workload-unmapped'; User = 'testunmapped' },
+        @{ Name = 'summary-admin'; User = 'testadmin' },
+        @{ Name = 'summary-manager'; User = 'testmanager' }
     )) {
         if (!(Invoke-Suite $suite.Name $suite.User)) { $failed++ }
     }
