@@ -22,6 +22,7 @@
 - [Бизнес-логика и владельцы объектов](documentation/logic.md)
 - [Формы и отчёты](documentation/ui.md) и [правила интерфейса](documentation/ui_guidelines.md)
 - [Приёмка, контрольные данные и демонстрация](documentation/testing_guidelines.md)
+- [Чек-лист выпуска и протокол T01–T10](documentation/release_checklist.md)
 - [Исключения Git для 1С](documentation/git_1c_guidelines.md)
 - [Регламент коммитов](ai_workflow/git_commit_policy.md), [шаблон задачи](ai_workflow/prompt_optimizer.md) и [журнал изменений](changelog/CHANGELOG.md)
 
