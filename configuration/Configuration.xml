@@ -270,6 +270,10 @@
 			<Role>Администратор</Role>
 			<Role>РуководительПроекта</Role>
 			<Role>Исполнитель</Role>
+			<Catalog>Исполнители</Catalog>
+			<Catalog>СтатусыЗадач</Catalog>
+			<Catalog>Проекты</Catalog>
+			<Enum>СостоянияПроектов</Enum>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
