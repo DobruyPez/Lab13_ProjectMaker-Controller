@@ -273,6 +273,8 @@
 			<Catalog>Исполнители</Catalog>
 			<Catalog>СтатусыЗадач</Catalog>
 			<Catalog>Проекты</Catalog>
+			<Document>ПостановкаЗадачи</Document>
+			<Document>ОтчетОВыполнении</Document>
 			<Enum>СостоянияПроектов</Enum>
 		</ChildObjects>
 	</Configuration>
