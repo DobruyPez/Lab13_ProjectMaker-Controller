@@ -1,0 +1,44 @@
+# Файловые базы 1С и рабочие файлы платформы
+*.[1][cC][dD]
+1Cv8.*
+1Cv8Tmp.*
+1Cv8Log/
+1Cv8FTxt/
+1Cv8JobScheduler/
+*.[dD][tT]
+*.lgf
+*.lgp
+
+# Рабочая область EDT, кэш и локальная инфраструктура
+.metadata/
+.cache/
+.edt-workspace/
+/workspace/
+/.local/
+/infobases/
+/backups/
+/export/
+*.launch
+*.launch.local
+*.user
+.window-state*
+/.vscode/
+/.idea/
+.env
+.env.*
+!.env.example
+
+# Резервные копии и временные файлы редакторов
+*.bak
+*.backup
+*.tmp
+*.swp
+*~
+~$*
+Thumbs.db
+.DS_Store
+
+# Блокировки файловой базы учебной платформы
+*.[cC][fF][lL]
+1Cv8snc.*
+1Cv8tmp.*
