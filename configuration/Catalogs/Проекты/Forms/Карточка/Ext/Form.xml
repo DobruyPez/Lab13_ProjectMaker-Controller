@@ -1,0 +1,124 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Group>Vertical</Group>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="КнопкаЗаписьКарточки" id="200">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ЗаписьКарточки</CommandName>
+				<ExtendedTooltip name="КнопкаЗаписьКарточкиРасширеннаяПодсказка" id="204"/>
+			</Button>
+			<Button name="КнопкаАктивацияПроекта" id="201">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.АктивацияПроекта</CommandName>
+				<ExtendedTooltip name="КнопкаАктивацияПроектаРасширеннаяПодсказка" id="205"/>
+			</Button>
+			<Button name="КнопкаЗакрытиеПроекта" id="202">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ЗакрытиеПроекта</CommandName>
+				<ExtendedTooltip name="КнопкаЗакрытиеПроектаРасширеннаяПодсказка" id="206"/>
+			</Button>
+			<Button name="КнопкаЗадачиПроекта" id="203">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ЗадачиПроекта</CommandName>
+				<ExtendedTooltip name="КнопкаЗадачиПроектаРасширеннаяПодсказка" id="207"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="ПолеDescription" id="1">
+			<DataPath>Объект.Description</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наименование</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ПолеDescriptionКонтекстноеМеню" id="208"/>
+			<ExtendedTooltip name="ПолеDescriptionРасширеннаяПодсказка" id="209"/>
+		</InputField>
+		<InputField name="ПолеРуководитель" id="2">
+			<DataPath>Объект.Руководитель</DataPath>
+			<ContextMenu name="ПолеРуководительКонтекстноеМеню" id="211"/>
+			<ExtendedTooltip name="ПолеРуководительРасширеннаяПодсказка" id="212"/>
+		</InputField>
+		<InputField name="ПолеНачало" id="3">
+			<DataPath>Объект.Начало</DataPath>
+			<ContextMenu name="ПолеНачалоКонтекстноеМеню" id="214"/>
+			<ExtendedTooltip name="ПолеНачалоРасширеннаяПодсказка" id="215"/>
+		</InputField>
+		<InputField name="ПолеСрок" id="4">
+			<DataPath>Объект.Срок</DataPath>
+			<ContextMenu name="ПолеСрокКонтекстноеМеню" id="217"/>
+			<ExtendedTooltip name="ПолеСрокРасширеннаяПодсказка" id="218"/>
+		</InputField>
+		<LabelField name="ПолеСостояние" id="5">
+			<DataPath>Объект.Состояние</DataPath>
+			<ContextMenu name="ПолеСостояниеКонтекстноеМеню" id="220"/>
+			<ExtendedTooltip name="ПолеСостояниеРасширеннаяПодсказка" id="221"/>
+		</LabelField>
+		<LabelField name="ПолеДатаЗакрытия" id="6">
+			<DataPath>Объект.ДатаЗакрытия</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата закрытия</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ПолеДатаЗакрытияКонтекстноеМеню" id="223"/>
+			<ExtendedTooltip name="ПолеДатаЗакрытияРасширеннаяПодсказка" id="224"/>
+		</LabelField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.Проекты</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗаписьКарточки" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ЗаписьКарточки</Action>
+		</Command>
+		<Command name="АктивацияПроекта" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Активировать</v8:content>
+				</v8:item>
+			</Title>
+			<Action>АктивацияПроекта</Action>
+		</Command>
+		<Command name="ЗакрытиеПроекта" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Закрыть</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ЗакрытиеПроекта</Action>
+		</Command>
+		<Command name="ЗадачиПроекта" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Задачи проекта</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ЗадачиПроекта</Action>
+		</Command>
+	</Commands>
+</Form>

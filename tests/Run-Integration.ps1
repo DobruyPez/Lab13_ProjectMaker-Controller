@@ -120,7 +120,9 @@ try {
         @{ Name = 'workload-worker'; User = 'testworker' },
         @{ Name = 'workload-unmapped'; User = 'testunmapped' },
         @{ Name = 'summary-admin'; User = 'testadmin' },
-        @{ Name = 'summary-manager'; User = 'testmanager' }
+        @{ Name = 'summary-manager'; User = 'testmanager' },
+        @{ Name = 'forms-manager'; User = 'testmanager' },
+        @{ Name = 'forms-worker'; User = 'testworker' }
     )) {
         if (!(Invoke-Suite $suite.Name $suite.User)) { $failed++ }
     }

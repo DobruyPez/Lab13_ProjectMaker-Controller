@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <Rights xmlns="http://v8.1c.ru/8.2/roles" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="Rights" version="2.21">
 	<setForNewObjects>false</setForNewObjects>
 	<setForAttributesByDefault>true</setForAttributesByDefault>
@@ -67,8 +67,11 @@
 				<condition>ГДЕ &amp;ТекущийИсполнитель &lt;&gt; ЗНАЧЕНИЕ(Справочник.Исполнители.ПустаяСсылка) И Проект.Руководитель = &amp;ТекущийИсполнитель</condition>
 			</restrictionByCondition>
 		</right>
-	<right><name>View</name><value>true</value></right>
-</object>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
 	<object>
 		<name>Catalog.Исполнители.Attribute.ИдентификаторПользователяИБ</name>
 		<right>
@@ -78,6 +81,17 @@
 		<right>
 			<name>Edit</name>
 			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.СводкаПоПроекту</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -183,6 +197,13 @@
 		</right>
 	</object>
 	<object>
+		<name>CommonForm.РабочийСтол</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.СтатусыЗадач</name>
 		<right>
 			<name>Read</name>
@@ -248,5 +269,4 @@
 			<value>true</value>
 		</right>
 	</object>
-	<object><name>Report.СводкаПоПроекту</name><right><name>Use</name><value>true</value></right><right><name>View</name><value>true</value></right></object>
 </Rights>
