@@ -1,6 +1,7 @@
 ﻿[CmdletBinding()]
 param(
     [string]$PlatformExe,
+    [switch]$CreateDemo,
     [ValidateRange(5, 600)][int]$TimeoutSeconds = 60,
     [string]$OutputDirectory = [System.IO.Path]::GetTempPath()
 )
@@ -92,7 +93,7 @@ try {
     }
     [IO.File]::WriteAllText($commonMetadata, $commonXml.Replace('<ServerCall>false</ServerCall>', '<ServerCall>true</ServerCall>'), $utf8)
     $commonModule = Join-Path $source 'CommonModules\УчетЗадач\Ext\Module.bsl'
-    foreach ($part in @('Fixtures.bsl', 'Workflow.bsl', 'Access.bsl', 'Workload.bsl', 'Summary.bsl', 'Dispatch.bsl')) {
+    foreach ($part in @('Fixtures.bsl', 'Workflow.bsl', 'Access.bsl', 'Workload.bsl', 'Summary.bsl', 'Demo.bsl', 'Dispatch.bsl')) {
         [IO.File]::AppendAllText($commonModule, [Environment]::NewLine + [IO.File]::ReadAllText((Join-Path $PSScriptRoot $part)), $utf8)
     }
     $startup = [IO.File]::ReadAllText((Join-Path $PSScriptRoot 'TestClient.bsl'))
@@ -107,6 +108,17 @@ try {
     Write-Host 'PASS syntax'
 
     if (!(Invoke-Suite 'bootstrap')) { throw 'Не удалось создать администратора тестовой базы.' }
+    if ($CreateDemo) {
+        if (!(Invoke-Suite 'demo' 'testadmin')) { throw 'Не удалось подготовить демонстрационные данные.' }
+        $production = Join-Path $repository 'configuration'
+        $adminDesigner = $designer + @('/Ntestadmin')
+        Invoke-OneC 'demo-restore' ($adminDesigner + @('/LoadConfigFromFiles', ('"' + $production + '"')))
+        Invoke-OneC 'demo-update' ($adminDesigner + @('/UpdateDBCfg', '-WarningsAsErrors'))
+        Invoke-OneC 'demo-check' ($adminDesigner + @('/CheckConfig', '-ConfigLogIntegrity', '-CheckModules', '-Server', '-ThinClientManagedApplication'))
+        $results.Add([pscustomobject]@{ suite = 'demo-production-configuration'; status = 'passed' })
+        Write-Host "Демонстрационная ИБ: $database"
+        return
+    }
     if (!(Invoke-Suite 'seed' 'testadmin')) { throw 'Не удалось подготовить контрольные данные.' }
 
     $failed = 0
@@ -131,6 +143,6 @@ try {
     $results.Add([pscustomobject]@{ suite = 'run'; status = 'failed'; message = $_.Exception.Message })
     throw
 } finally {
-    $summary = [ordered]@{ platform = $exe; results = @($results.ToArray()) }
+    $summary = [ordered]@{ platform = $exe; database = $database; results = @($results.ToArray()) }
     $summary | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $run 'summary.json') -Encoding UTF8
 }
