@@ -63,7 +63,7 @@
 			<RegisterRecords>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ИсторияСтатусов</xr:Item>
 			</RegisterRecords>
-			<PostInPrivilegedMode>false</PostInPrivilegedMode>
+			<PostInPrivilegedMode>true</PostInPrivilegedMode>
 			<UnpostInPrivilegedMode>false</UnpostInPrivilegedMode>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<DataLockFields/>

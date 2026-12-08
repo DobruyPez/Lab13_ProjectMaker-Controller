@@ -64,7 +64,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ИсторияСтатусов</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ВремяВыполнения</xr:Item>
 			</RegisterRecords>
-			<PostInPrivilegedMode>false</PostInPrivilegedMode>
+			<PostInPrivilegedMode>true</PostInPrivilegedMode>
 			<UnpostInPrivilegedMode>false</UnpostInPrivilegedMode>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<DataLockFields/>

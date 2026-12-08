@@ -267,6 +267,7 @@
 			<Subsystem>Проекты</Subsystem>
 			<Subsystem>Задачи</Subsystem>
 			<Subsystem>Администрирование</Subsystem>
+			<SessionParameter>ТекущийИсполнитель</SessionParameter>
 			<Role>Администратор</Role>
 			<Role>РуководительПроекта</Role>
 			<Role>Исполнитель</Role>
