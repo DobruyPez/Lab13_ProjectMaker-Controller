@@ -73,6 +73,53 @@
 			<ContextMenu name="ПолеДатаЗакрытияКонтекстноеМеню" id="223"/>
 			<ExtendedTooltip name="ПолеДатаЗакрытияРасширеннаяПодсказка" id="224"/>
 		</LabelField>
+		<Table name="КомандаПроекта" id="450">
+			<Representation>List</Representation>
+			<TitleLocation>Top</TitleLocation>
+			<HeightInTableRows>6</HeightInTableRows>
+			<DataPath>Объект.Участники</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Команда проекта</v8:content>
+				</v8:item>
+			</Title>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="КомандаПроектаКонтекстноеМеню" id="458"/>
+			<AutoCommandBar name="КомандаПроектаКоманднаяПанель" id="459"/>
+			<ExtendedTooltip name="КомандаПроектаРасширеннаяПодсказка" id="460"/>
+			<SearchStringAddition name="КомандаПроектаСтрокаПоиска" id="461">
+				<AdditionSource>
+					<Item>КомандаПроекта</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="КомандаПроектаСтрокаПоискаКонтекстноеМеню" id="462"/>
+				<ExtendedTooltip name="КомандаПроектаСтрокаПоискаРасширеннаяПодсказка" id="463"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="КомандаПроектаСостояниеПросмотра" id="464">
+				<AdditionSource>
+					<Item>КомандаПроекта</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="КомандаПроектаСостояниеПросмотраКонтекстноеМеню" id="465"/>
+				<ExtendedTooltip name="КомандаПроектаСостояниеПросмотраРасширеннаяПодсказка" id="466"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="КомандаПроектаУправлениеПоиском" id="467">
+				<AdditionSource>
+					<Item>КомандаПроекта</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="КомандаПроектаУправлениеПоискомКонтекстноеМеню" id="468"/>
+				<ExtendedTooltip name="КомандаПроектаУправлениеПоискомРасширеннаяПодсказка" id="469"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="УчастникПроекта" id="451">
+					<DataPath>Объект.Участники.Исполнитель</DataPath>
+					<ContextMenu name="УчастникПроектаКонтекстноеМеню" id="470"/>
+					<ExtendedTooltip name="УчастникПроектаРасширеннаяПодсказка" id="471"/>
+				</InputField>
+			</ChildItems>
+		</Table>
 	</ChildItems>
 	<Attributes>
 		<Attribute name="Объект" id="1">
