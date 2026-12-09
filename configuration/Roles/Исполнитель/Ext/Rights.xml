@@ -9,7 +9,7 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>ГДЕ &amp;ТекущийИсполнитель &lt;&gt; ЗНАЧЕНИЕ(Справочник.Исполнители.ПустаяСсылка) И Ссылка В (ВЫБРАТЬ Задачи.Проект ИЗ Документ.ПостановкаЗадачи КАК Задачи ГДЕ Задачи.Проведен И Задачи.Исполнитель = &amp;ТекущийИсполнитель)</condition>
+				<condition>ГДЕ &amp;ТекущийИсполнитель &lt;&gt; ЗНАЧЕНИЕ(Справочник.Исполнители.ПустаяСсылка) И Ссылка В (ВЫБРАТЬ Задачи.Проект ИЗ Документ.ПостановкаЗадачи КАК Задачи ГДЕ Задачи.Проведен И НЕ Задачи.ПометкаУдаления И Задачи.Исполнитель = &amp;ТекущийИсполнитель)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -43,16 +43,53 @@
 		</right>
 	</object>
 	<object>
+		<name>CommonCommand.Просроченные</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ПостановкаЗадачи</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>ГДЕ &amp;ТекущийИсполнитель &lt;&gt; ЗНАЧЕНИЕ(Справочник.Исполнители.ПустаяСсылка) И Проведен И Исполнитель = &amp;ТекущийИсполнитель</condition>
+				<condition>ГДЕ &amp;ТекущийИсполнитель &lt;&gt; ЗНАЧЕНИЕ(Справочник.Исполнители.ПустаяСсылка) И Исполнитель = &amp;ТекущийИсполнитель</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
+			<name>Insert</name>
+			<value>true</value>
+			<restrictionByCondition>
+				<condition>ГДЕ &amp;ТекущийИсполнитель &lt;&gt; ЗНАЧЕНИЕ(Справочник.Исполнители.ПустаяСсылка) И Исполнитель = &amp;ТекущийИсполнитель</condition>
+			</restrictionByCondition>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+			<restrictionByCondition>
+				<condition>ГДЕ &amp;ТекущийИсполнитель &lt;&gt; ЗНАЧЕНИЕ(Справочник.Исполнители.ПустаяСсылка) И Исполнитель = &amp;ТекущийИсполнитель</condition>
+			</restrictionByCondition>
+		</right>
+		<right>
+			<name>Posting</name>
+			<value>true</value>
+		</right>
+		<right>
 			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InteractiveInsert</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InteractivePosting</name>
 			<value>true</value>
 		</right>
 		<right>
@@ -152,13 +189,6 @@
 		</right>
 	</object>
 	<object>
-		<name>CommonCommand.Просроченные</name>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.СтатусыЗадач</name>
 		<right>
 			<name>Read</name>
@@ -182,7 +212,7 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>ГДЕ &amp;ТекущийИсполнитель &lt;&gt; ЗНАЧЕНИЕ(Справочник.Исполнители.ПустаяСсылка) И Ссылка = &amp;ТекущийИсполнитель</condition>
+				<condition>ГДЕ &amp;ТекущийИсполнитель &lt;&gt; ЗНАЧЕНИЕ(Справочник.Исполнители.ПустаяСсылка) И (Ссылка = &amp;ТекущийИсполнитель ИЛИ Ссылка В (ВЫБРАТЬ Задачи.Проект.Руководитель ИЗ Документ.ПостановкаЗадачи КАК Задачи ГДЕ Задачи.Проведен И НЕ Задачи.ПометкаУдаления И Задачи.Исполнитель = &amp;ТекущийИсполнитель))</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
