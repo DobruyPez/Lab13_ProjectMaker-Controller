@@ -189,6 +189,13 @@
 		</right>
 	</object>
 	<object>
+		<name>CommonCommand.Просроченные</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.СтатусыЗадач</name>
 		<right>
 			<name>Read</name>
